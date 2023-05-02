@@ -37,3 +37,6 @@ Config (cfg) Name:	Command Argument with Default value
 * ReportType:	--report-type 	hta
 * ThisWeekDir:	-w	userbase\Media\ThisWeek
 * ZipExe:	-z or --zip-exe	C:\\PROGRA~1\\7-ZIP\\7z.exe
+
+# Sample Validation Report
+![image](https://user-images.githubusercontent.com/127990474/235655989-69dd333c-3cab-4449-b362-3c8362a8f672.png)
